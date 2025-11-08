@@ -1,0 +1,13 @@
+{
+  "name": "yingtai-medical-knowledge-search",
+  "version": "1.0.0",
+  "private": true,
+  "description": "瑛泰医疗集团 - 知识库检索前端（Node.js 无依赖服务）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

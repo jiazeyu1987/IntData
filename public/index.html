@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>瑛泰医疗集团 · 知识检索</title>
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="brand">
+        <span class="logo" aria-hidden>🩺</span>
+        <h1>瑛泰医疗集团 · 知识检索</h1>
+      </div>
+      <div class="controls">
+        <button id="themeToggle" class="btn" title="切换主题">🌗 主题</button>
+        <button id="editEmbed" class="btn btn-primary" title="调试/编辑嵌入代码">🛠 调试</button>
+      </div>
+    </header>
+    <main class="app-main">
+      <div id="embedContainer" class="embed-container" aria-live="polite"></div>
+    </main>
+
+    <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 id="modalTitle">编辑嵌入代码</h2>
+          <button id="modalClose" class="btn btn-ghost" aria-label="关闭">✖</button>
+        </div>
+        <div class="modal-body">
+          <label for="embedInput" class="label">仅支持 &lt;iframe&gt; 代码：</label>
+          <textarea id="embedInput" class="textarea" rows="8" spellcheck="false" placeholder="&lt;iframe ...&gt;&lt;/iframe&gt;"></textarea>
+          <p class="hint">提示：禁止使用 &lt;script&gt; 标签。保存后将持久化，下次启动自动加载。</p>
+        </div>
+        <div class="modal-footer">
+          <button id="saveEmbed" class="btn btn-primary">保存</button>
+          <button id="cancelEmbed" class="btn">取消</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+  </html>

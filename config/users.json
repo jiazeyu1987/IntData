@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "id": "b80c1468-3bf2-47d4-b230-660f6b4ee024",
+      "email": "jiazeyu@int-medical.com",
+      "name": "jiazeyu",
+      "password": "scrypt$178126d5d4e6001408b6bc39d8a70472$d61abf75fd5ddf8a7aa9d46d9dfc0916a3680fbf3d078986de300946a7f5ff02",
+      "groups": [
+        "admin"
+      ],
+      "createdAt": "2025-11-08T11:30:58.920Z"
+    }
+  ],
+  "resetTokens": []
+}
